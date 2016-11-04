@@ -139,8 +139,6 @@ See the [jsHybugger](http://www.jshybugger.com) home page for details.
 
 When all else fails, you can always use `console.log('...');` or `alert('...');` to mobile web application. I know it's not pretty, but it can help when you're in a jam.
 
-Advanced log message handling can be found on [[Exception Log Handling]].
-
 #### Android
 
 On Android, all `console.log('...');` messages will appear as printouts in the command-line tool `logcat`, which is bundled with the Android SDK and integrated into the Android Eclipse plugin.
