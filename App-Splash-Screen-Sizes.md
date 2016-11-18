@@ -97,8 +97,8 @@
     - Portrait: **750x1334px**
     - Landscape: **1334x750px**
   - iPhone 6 Plus (3x)
-    - Portrait: **1080x1920px**
-    - Landscape: **1920x1080px**
+    - Portrait: **1242x2208px**
+    - Landscape: **2208x1242px**
 
 ### Notes
 
